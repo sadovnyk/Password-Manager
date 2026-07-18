@@ -30,7 +30,7 @@ A desktop password manager built with Python and CustomTkinter, featuring encryp
 1. Clone the repository:
 ```bash
    git clone https://github.com/sadovnyk/Password-Manager.git
-   cd <Password-Manager>
+   cd Password-Manager
 ```
 
 2. (Optional but recommended) Create a virtual environment:
