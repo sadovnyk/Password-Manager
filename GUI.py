@@ -1,4 +1,5 @@
 from __future__ import annotations
+import os
 import re
 import sys
 import customtkinter as ctk
@@ -72,6 +73,12 @@ class App(ctk.CTk):
     def __init__(self):
         super().__init__()
         self.title("Password Manager")
+
+        # Window/taskbar icon. In a PyInstaller build, bundled files live in sys._MEIPASS.
+        base_dir = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+        icon_path = os.path.join(base_dir, "assets", "icon.ico")
+        if sys.platform == "win32" and os.path.exists(icon_path):
+            self.iconbitmap(icon_path)
 
         self.geometry("960x640")
         self.minsize(800, 540)
