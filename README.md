@@ -41,20 +41,20 @@ The app is added to the Start menu and can be removed via *Settings → Apps*. U
 
 1. Clone the repository:
 ```bash
-   git clone https://github.com/sadovnyk/Password-Manager.git
-   cd Password-Manager
+git clone https://github.com/sadovnyk/Password-Manager.git
+cd Password-Manager
 ```
 
 2. (Optional but recommended) Create a virtual environment (Python 3.13 recommended):
 ```bash
-   python -m venv .venv
-   .venv\Scripts\activate      # Windows
-   source .venv/bin/activate   # macOS/Linux
+python -m venv .venv
+.venv\Scripts\activate      # Windows
+source .venv/bin/activate   # macOS/Linux
 ```
 
 3. Install dependencies:
 ```bash
-   pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 ## Usage
